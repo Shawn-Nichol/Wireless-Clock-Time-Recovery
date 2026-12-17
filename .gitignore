@@ -1,0 +1,11 @@
+# Packet captures can contain internal hostnames, IPs and DNS history.
+# Keep them out of the repository.
+*.pcap
+*.pcapng
+*.cap
+*.etl
+
+# Local notes and exports
+*.log
+notes/
+__pycache__/
